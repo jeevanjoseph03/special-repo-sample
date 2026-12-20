@@ -1,5 +1,6 @@
 # special-repo-sample
-### Hi there, I'm [Your Name] 👋
+
+### Hi there, I'm Jeevan 👋
 
 I'm a software developer focused on **[Your Focus, e.g., Backend Engineering / AI & ML / Full-Stack Development]**.
 
@@ -12,10 +13,12 @@ I'm a software developer focused on **[Your Focus, e.g., Backend Engineering / A
 ---
 
 ### 🛠️ Tech Stack
+
 - **Languages:** Python, C, SQL, JavaScript
 - **Tools & Platforms:** Git, GitHub, Docker, Linux
 
 ---
 
 ### 📊 GitHub Stats
+
 ![Your GitHub Stats](https://vercel.app)
